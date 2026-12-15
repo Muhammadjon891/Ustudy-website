@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ustudy— Kelajagingizni bilim bilan yarating</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sahifa-boshi" id="sahifaBoshi">
+  <div class="konteyner bosh-qator">
+
+      <div class="logotip-matn">
+       <img class="logo-ustudy" src="https://ustudy.uz/assets/ustudy-logo-CErd1_xO.webp" alt="">
+      </div>
+    </a>
+
+    <nav class="navigatsiya-menyusi" aria-label="Asosiy menyu">
+      <a href="#bosh-sahifa" class="navigatsiya-havola faol" data-bolim="bosh-sahifa" data-tarjima="menyuBosh">Home</a>
+      <a href="#kurslar" class="navigatsiya-havola" data-bolim="kurslar" data-tarjima="menyuKurslar">Courses</a>
+      <a href="#oqituvchilar" class="navigatsiya-havola" data-bolim="oqituvchilar" data-tarjima="menyuOqituvchilar">Teachers</a>
+      <a href="#biz-haqimizda" class="navigatsiya-havola" data-bolim="biz-haqimizda" data-tarjima="menyuHaqimizda">About Us</a>
+      <a href="#boglanish" class="navigatsiya-havola" data-bolim="boglanish" data-tarjima="menyuBoglanish">Contact</a>
+    </nav>
+
+    <div class="bosh-amallar">
+      <div class="til-tanlash">
+       
+        
+         
+        </button>
+        <div class="til-royxati" id="tilRoyxati" role="listbox" aria-label="Tilni tanlash">
+          <button type="button" class="til-bandi tanlangan" data-til="uz">O‘zbekcha <span>UZ</span></button>
+          <button type="button" class="til-bandi" data-til="en">English <span>EN</span></button>
+          <button type="button" class="til-bandi" data-til="ru">Русский <span>RU</span></button>
+        </div>
+      </div>
+
+      <button type="button" class="savat-tugmasi" id="savatOchishTugmasi" aria-label="Savatni ochish">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span class="savat-hisoblagich" id="savatHisoblagich">0</span>
+      </button>
+
+      <div class="kirish-guruhi">
+        <button type="button" class="tugma tugma-chegarali tugma-kichik" id="kirishModalTugmasi" data-tarjima="kirishTugma">Login</button>
+        <button type="button" class="tugma tugma-urguli tugma-kichik" id="royxatModalTugmasi" data-tarjima="royxatTugma">Register</button>
+      </div>
+
+      <button type="button" class="mobil-menyu-tugmasi" id="mobilMenyuOchish" aria-label="Menyuni ochish">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobil-qoplama" id="mobilQoplama"></div>
+<aside class="mobil-panel" id="mobilPanel" aria-label="Mobil menyu">
+  <div class="panel-yuqori">
+    <span class="logotip-nomi">Ilm<span>hub</span></span>
+    <button type="button" class="yopish-tugmasi" id="mobilMenyuYopish" aria-label="Menyuni yopish">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <div class="mobil-havolalar">
+    <a href="#bosh-sahifa" class="mobil-havola" data-tarjima="menyuBosh">Home</a>
+    <a href="#kurslar" class="mobil-havola" data-tarjima="menyuKurslar">Courses</a>
+    <a href="#oqituvchilar" class="mobil-havola" data-tarjima="menyuOqituvchilar">Teachers</a>
+    <a href="#biz-haqimizda" class="mobil-havola" data-tarjima="menyuHaqimizda">About Us</a>
+    <a href="#boglanish" class="mobil-havola" data-tarjima="menyuBoglanish">Contact</a>
+  </div>
+  <div class="mobil-kirish-amallari">
+    <button type="button" class="tugma tugma-chegarali tugma-kichik" id="mobilKirishTugma" data-tarjima="kirishTugma">Login</button>
+    <button type="button" class="tugma tugma-urguli tugma-kichik" id="mobilRoyxatTugma" data-tarjima="royxatTugma">Register</button>
+  </div>
+</aside>
+
+<main class="asosiy-qism">
+  <section class="bosh-qahramon" id="bosh-sahifa">
+    <div class="konteyner qahramon-tuzilma">
+      <div>
+       
+        <h1 class="qahramon-sarlavha" data-tarjima="qahramonSarlavha">Kelajagingizni <span class="urguli-soz">bilim</span> bilan yarating.</h1>
+        <p class="qahramon-matn" data-tarjima="qahramonMatn">
+          Ilmhub akademik intizom, kuchli ustozlar mentorligi va amaliy metodikani birlashtirgan zamonaviy o‘quv markazidir. Tillar, aniq fanlar, dasturlash hamda xalqaro imtihonlarga puxta tayyorgarlik ko‘ring.
+        </p>
+        <div class="qahramon-tugmalar">
+          <a href="#kurslar" class="tugma tugma-asosiy" data-tarjima="kurslarniKorish">Kurslarni ko‘rish</a>
+          <a href="#biz-haqimizda" class="tugma tugma-chegarali" data-tarjima="bizHaqimizdaTugma">Biz haqimizda</a>
+        </div>
+        <div class="qahramon-korsatkichlar">
+          <div class="korsatkich-quti">
+            <div class="korsatkich-qiymat">7.5+</div>
+            <div class="korsatkich-izoh" data-tarjima="qahramonStat1">O‘rtacha IELTS natijasi</div>
+          </div>
+          <div class="korsatkich-quti">
+            <div class="korsatkich-qiymat">96%</div>
+            <div class="korsatkich-izoh" data-tarjima="qahramonStat2">Bitiruvchilar muvaffaqiyati</div>
+          </div>
+          <div class="korsatkich-quti">
+            <div class="korsatkich-qiymat">12:1</div>
+            <div class="korsatkich-izoh" data-tarjima="qahramonStat3">Guruhdagi o‘rtacha nisbat</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="qahramon-vizual">
+        <div class="qahramon-ramka">
+          <img
+            src="rasm1.jpg"
+            alt="Ilmhub talabalari zamonaviy o‘quv muhitida hamkorlikda dars tayyorlamoqda"
+           
+          >
+        </div>
+       
+      </div>
+    </div>
+  </section>
+
+  <section class="bolim-maydoni biz-haqimizda-bolimi" id="biz-haqimizda">
+    <div class="konteyner haqimizda-tuzilma">
+      <div>
+        <div class="haqimizda-rasm">
+          <img
+            src="student.jpg"
+            alt="Ustoz va talabalar o‘quv loyihasi ustida ishlamoqda"
+            
+          >
+        </div>
+        <div class="haqimizda-tilla-bar">
+          <div class="tilla-belgi">IH</div>
+          <div>
+            <div style="font-weight:700;font-size:0.9rem;color:var(--kok-rang);" data-tarjima="haqimizdaBarSarlavha">Samarqand markazida xalqaro akademik muhit</div>
+            <div style="font-size:0.82rem;color:var(--matn-ikkinchi);" data-tarjima="haqimizdaBarMatn">Har bir o‘quvchining salohiyatini aniq maqsadga yo‘naltiramiz</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <span class="bolim-yorligi" data-tarjima="haqimizdaYorliq">Biz haqimizda</span>
+        <h2 class="bolim-nomi" style="text-align:left;" data-tarjima="haqimizdaSarlavha">Ilm va amaliyot uyg‘unlashgan maskan</h2>
+        <p class="bolim-tavsifi" style="text-align:left;margin-bottom:14px;" data-tarjima="haqimizdaTavsif">
+          Ilmhub ta’lim markazi yoshlar va mutaxassislarga zamonaviy bilim, tanqidiy fikrlash hamda xalqaro sertifikatlar olish yo‘lida tizimli ko‘mak beradi. Biz yodlashga emas, chuqur tushunish va qo‘llashga asoslangan o‘quv muhitini yaratdik.
+        </p>
+
+        <div class="maqsad-ustunlar">
+          <div class="maqsad-kartasi">
+            <h3 class="maqsad-sarlavha"></span><span data-tarjima="missiyaSarlavha">Missiyamiz</span></h3>
+            <p class="maqsad-matn" data-tarjima="missiyaMatn">
+              Har bir o‘quvchiga kuchli ustozlar, dolzarb o‘quv dasturlari va doimiy mentorlik yordamida yuqori akademik natijalarga erishish imkonini berish.
+            </p>
+          </div>
+          <div class="maqsad-kartasi">
+            <h3 class="maqsad-sarlavha"></span><span data-tarjima="vizionSarlavha">Vizionimiz</span></h3>
+            <p class="maqsad-matn" data-tarjima="vizionMatn">
+              Markaziy Osiyoda yetakchi akademik va texnologik ta’lim markaziga aylanib, global bozorda raqobatbardosh yetakchilarni tayyorlash.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolim-maydoni kurslar-bolimi" id="kurslar">
+    <div class="konteyner">
+      <div class="bolim-sarlavhasi">
+        <span class="bolim-yorligi" data-tarjima="kurslarYorliq">O‘quv dasturlari</span>
+        <h2 class="bolim-nomi" data-tarjima="kurslarSarlavha">Kurslarimiz bilan tanishing</h2>
+        <p class="bolim-tavsifi" data-tarjima="kurslarTavsif">
+          Yo‘nalish bo‘yicha saralang, kalit so‘z orqali qidiring va o‘zingizga mos dasturni savatga qo‘shing.
+        </p>
+      </div>
+
+      <div class="kurslar-panel">
+        <div class="qidiruv-qatori">
+          <div class="qidiruv-maydoni">
+            <svg class="qidiruv-belgi" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" class="qidiruv-input" id="kursQidiruvInput" placeholder="Kurs nomini yoki yo‘nalishni qidiring..." aria-label="Kurslarni qidirish">
+          </div>
+          <div class="natija-soni" id="kursNatijaSoni">6 ta kurs ko‘rsatilmoqda</div>
+        </div>
+
+        <div class="kategoriya-tugmalari" id="kategoriyaTugmalari" role="tablist" aria-label="Kurs kategoriyalari">
+          <button type="button" class="kategoriya-tugma faol" data-kategoriya="All">All</button>
+          <button type="button" class="kategoriya-tugma" data-kategoriya="English Language">English Language</button>
+          <button type="button" class="kategoriya-tugma" data-kategoriya="Mathematics">Mathematics</button>
+          <button type="button" class="kategoriya-tugma" data-kategoriya="Programming">Programming</button>
+          <button type="button" class="kategoriya-tugma" data-kategoriya="IELTS Preparation">IELTS Preparation</button>
+          <button type="button" class="kategoriya-tugma" data-kategoriya="SAT Preparation">SAT Preparation</button>
+        </div>
+      </div>
+
+      <div class="kurslar-tor" id="kurslarTor"></div>
+    </div>
+  </section>
+
+  <section class="bolim-maydoni oqituvchilar-bolimi" id="oqituvchilar">
+    <div class="konteyner">
+      <div class="bolim-sarlavhasi">
+        <h2 class="bolim-nomi" data-tarjima="oqituvchilarSarlavha">Tajribali ustozlarimiz</h2>
+        <p class="bolim-tavsifi" data-tarjima="oqituvchilarTavsif">
+          Xalqaro sertifikatlar va ko‘p yillik amaliy tajribaga ega mentorlar har bir darsni natijaga yo‘naltiradi.
+        </p>
+      </div>
+
+      <div class="oqituvchilar-tor">
+        <article class="oqituvchi-kartasi">
+          <div class="oqituvchi-rasmi">
+            <img
+              src="oqtuvchi1.jpg"
+              alt="Холматов Жалолиддин"
+             
+            >
+          </div>
+          <div class="oqituvchi-qismi">
+            <h3 class="oqituvchi-ismi">Холматов Жалолиддин</h3>
+            <div class="oqituvchi-fani">English Language & IELTS</div>
+            <span class="oqituvchi-tajriba">8 yillik tajriba · Band 8.5</span>
+          </div>
+        </article>
+
+        <article class="oqituvchi-kartasi">
+          <div class="oqituvchi-rasmi">
+            <img
+              src="oqtuvchi2.jpg"
+              alt="Минтурганов Алихан ">
+          </div>
+          <div class="oqituvchi-qismi">
+            <h3 class="oqituvchi-ismi">Минтурганов Алихан</h3>
+            <div class="oqituvchi-fani">Mathematics & SAT Math</div>
+            <span class="oqituvchi-tajriba">9 yillik tajriba · 790/800 SAT</span>
+          </div>
+        </article>
+
+        <article class="oqituvchi-kartasi">
+          <div class="oqituvchi-rasmi">
+            <img
+              src="oqtuvchi3.jpg"
+              alt="Saparov Abduxalil Farxodovich"
+              
+            >
+          </div>
+          <div class="oqituvchi-qismi">
+            <h3 class="oqituvchi-ismi">Saparov Abduxalil Farxodovich</h3>
+            <div class="oqituvchi-fani">Programming (Web & Python)</div>
+            <span class="oqituvchi-tajriba">7 yillik tajriba · Senior Dev</span>
+          </div>
+        </article>
+
+        <article class="oqituvchi-kartasi">
+          <div class="oqituvchi-rasmi">
+            <img
+              src="oqtuvchi4.jpg"
+              alt="Алиев Темур "
+             >
+          </div>
+          <div class="oqituvchi-qismi">
+            <h3 class="oqituvchi-ismi">Алиев Темур</h3>
+            <div class="oqituvchi-fani">SAT Verbal & Academic Writing</div>
+            <span class="oqituvchi-tajriba">6 yillik tajriba · CELTA</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolim-maydoni ustunliklar-bolimi" id="ustunliklar">
+    <div class="konteyner">
+      <div class="bolim-sarlavhasi">
+      
+        <h2 class="bolim-nomi" data-tarjima="ustunlikSarlavha">Nima uchun aynan Ustudy?</h2>
+        <p class="bolim-tavsifi" data-tarjima="ustunlikTavsif">
+          O‘quv jarayonining har bir bosqichi sizning vaqtingiz va maqsadingizni qadrlagan holda tuzilgan.
+        </p>
+      </div>
+
+      <div class="ustunliklar-tor">
+        <div class="ustunlik-kartasi">
+          <div class="ustunlik-belgi">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <h3 class="ustunlik-nomi" data-tarjima="afzallik1Nomi">Tajribali ustozlar</h3>
+          <p class="ustunlik-matni" data-tarjima="afzallik1Matn">Yuqori natijalarga erishgan va o‘qitish metodikasini mukammal egallagan mutaxassislar jamoasi.</p>
+        </div>
+
+        <div class="ustunlik-kartasi">
+          <div class="ustunlik-belgi">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3 class="ustunlik-nomi" data-tarjima="afzallik2Nomi">Zamonaviy o‘quv metodlari</h3>
+          <p class="ustunlik-matni" data-tarjima="afzallik2Matn">Interaktiv mashg‘ulotlar, raqamli resurslar va haftalik natija monitoringi bilan boyitilgan dasturlar.</p>
+        </div>
+
+        <div class="ustunlik-kartasi">
+          <div class="ustunlik-belgi">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3 class="ustunlik-nomi" data-tarjima="afzallik3Nomi">Amaliy darslar</h3>
+          <p class="ustunlik-matni" data-tarjima="afzallik3Matn">Nazariya real loyihalar, speaking sessiyalar va imtihon simulyatsiyalari bilan mustahkamlanadi.</p>
+        </div>
+
+        <div class="ustunlik-kartasi">
+          <div class="ustunlik-belgi">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <h3 class="ustunlik-nomi" data-tarjima="afzallik4Nomi">Individual yondashuv</h3>
+          <p class="ustunlik-matni" data-tarjima="afzallik4Matn">Har bir o‘quvchining kuchli va bo‘sh jihatlari aniqlanib, shaxsiy o‘sish rejasi tuziladi.</p>
+        </div>
+
+        <div class="ustunlik-kartasi">
+          <div class="ustunlik-belgi">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="8" r="6"></circle>
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+            </svg>
+          </div>
+          <h3 class="ustunlik-nomi" data-tarjima="afzallik5Nomi">Sertifikatlar</h3>
+          <p class="ustunlik-matni" data-tarjima="afzallik5Matn">Kursni muvaffaqiyatli tamomlagan bitiruvchilarga Ilmhub rasmiy sertifikati va tavsiyanomalar taqdim etiladi.</p>
+        </div>
+
+        <div class="ustunlik-kartasi">
+          <div class="ustunlik-belgi">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+            </svg>
+          </div>
+          <h3 class="ustunlik-nomi" data-tarjima="afzallik6Nomi">Doimiy mentorlik</h3>
+          <p class="ustunlik-matni" data-tarjima="afzallik6Matn">Darsdan tashqari vaqtlarda ham savollarga javob beruvchi kuratorlar va qo‘shimcha amaliy guruhlar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="statistika-bolimi" id="statistika">
+    <div class="konteyner statistika-tor">
+      <div class="statistika-kartasi">
+        <div class="statistika-soni" >15</div>
+        <div class="statistika-nomi" data-tarjima="statOquvchilar">O‘quvchilar soni</div>
+      </div>
+      <div class="statistika-kartasi">
+        <div class="statistika-soni">15</div>
+        <div class="statistika-nomi" data-tarjima="statUstozlar">Tajribali ustozlar</div>
+      </div>
+      <div class="statistika-kartasi">
+        <div class="statistika-soni">18</div>
+        <div class="statistika-nomi" data-tarjima="statKurslar">Mavjud kurslar</div>
+      </div>
+      <div class="statistika-kartasi">
+        <div class="statistika-soni">100</div>
+        <div class="statistika-nomi" data-tarjima="statBitiruvchilar">Muvaffaqiyatli bitiruvchilar</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolim-maydoni sharhlar-bolimi" id="sharhlar">
+    <div class="konteyner">
+      <div class="bolim-sarlavhasi">
+        <h2 class="bolim-nomi" data-tarjima="sharhSarlavha">Bitiruvchilarimiz taassurotlari</h2>
+        <p class="bolim-tavsifi" data-tarjima="sharhTavsif">
+          Ustudy dasturlari yordamida o‘z maqsadlariga erishgan talabalarimizning samimiy fikrlari.
+        </p>
+      </div>
+
+      <div class="sharh-oynasi">
+        <article class="sharh-kartasi">
+          <p class="sharh-matni" id="sharhMatni"></p>
+          <div class="sharh-pastki">
+            <img class="sharh-muallif-rasmi" src="https://api.my.ustudy.uz/storage/photo/y38CU8OfzSVeZRmt-1790589183.jpg" alt="" >
+            <div>
+              <div class="sharh-muallif-ismi" id="sharhMuallifIsmi"></div>
+              <div class="sharh-muallif-holati" id="sharhMuallifHolati"></div>
+            </div>
+          </div>
+        </article>
+
+        <div class="slayder-boshqaruv">
+          <button type="button" class="slayder-tugma" id="oldingiSharhTugma" aria-label="Oldingi fikr">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <div class="slayder-nuqtalar" id="sharhNuqtalari" role="tablist" aria-label="Fikrlar navigatsiyasi"></div>
+          <button type="button" class="slayder-tugma" id="keyingiSharhTugma" aria-label="Keyingi fikr">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolim-maydoni boglanish-bolimi" id="boglanish">
+    <div class="konteyner">
+      <div class="bolim-sarlavhasi">
+        
+        <h2 class="bolim-nomi" data-tarjima="aloqaSarlavha">Biz bilan bog‘laning</h2>
+        <p class="bolim-tavsifi" data-tarjima="aloqaTavsif">
+          Kurslar, jadval yoki bepul konsultatsiya bo‘yicha savollaringiz bormi? Xabar qoldiring, tez orada aloqaga chiqamiz.
+        </p>
+      </div>
+
+      <div class="boglanish-tuzilma">
+        <form class="boglanish-shakli" id="boglanishFormasi" novalidate>
+          <div class="maydon-guruhi">
+            <label for="murojaatIsm" class="maydon-yorligi" data-tarjima="ismYorliq">Ismingiz</label>
+            <input type="text" id="murojaatIsm" name="ism" class="maydon-kiritish" placeholder="Masalan: Aziza Karimova">
+            <div class="xato-matni" id="murojaatIsmXato"></div>
+          </div>
+
+          <div class="maydon-guruhi">
+            <label for="murojaatTelefon" class="maydon-yorligi" data-tarjima="telefonYorliq">Telefon raqamingiz</label>
+            <input type="tel" id="murojaatTelefon" name="telefon" class="maydon-kiritish" placeholder="+998 90 123 45 67">
+            <div class="xato-matni" id="murojaatTelefonXato"></div>
+          </div>
+
+          <div class="maydon-guruhi">
+            <label for="murojaatXabar" class="maydon-yorligi" data-tarjima="xabarYorliq">Xabaringiz</label>
+            <textarea id="murojaatXabar" name="xabar" class="maydon-kiritish" placeholder="Qaysi kurs sizni qiziqtiradi?"></textarea>
+            <div class="xato-matni" id="murojaatXabarXato"></div>
+          </div>
+
+          <button type="submit" class="tugma tugma-asosiy" style="width:100%;" data-tarjima="xabarYuborishTugma">Xabar yuborish</button>
+
+          <div class="muvaffaqiyat-xabari" id="boglanishMuvaffaqiyat" role="status">
+            Rahmat! Xabaringiz qabul qilindi. Mutaxassisimiz siz bilan tez orada bog‘lanadi.
+          </div>
+        </form>
+
+        <aside class="manzil-kartasi">
+          <h3 class="manzil-sarlavha" data-tarjima="kampusSarlavha">Ustudy Akademik Kampusi</h3>
+          <p class="manzil-izoh" data-tarjima="kampusIzoh">Toshkent shahrining markazida joylashgan qulay o‘quv binomizga tashrif buyuring.</p>
+
+          <div class="aloqa-royxati">
+            <div class="aloqa-bandi">
+              <div class="aloqa-belgisi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="aloqa-nomi" data-tarjima="manzilNomi">Manzil</div>
+                <div class="aloqa-qiymati">Toshkent, Mirzo Ulug'bek ko'chasi, O‘zbekiston</div>
+              </div>
+            </div>
+
+            <div class="aloqa-bandi">
+              <div class="aloqa-belgisi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="aloqa-nomi" data-tarjima="telefonNomi">Telefon</div>
+                <div class="aloqa-qiymati">+998 (66) 234-56-78</div>
+              </div>
+            </div>
+
+            <div class="aloqa-bandi">
+              <div class="aloqa-belgisi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="aloqa-nomi">Email</div>
+                <div class="aloqa-qiymati">admissions@Ustudy.uz</div>
+              </div>
+            </div>
+
+            <div class="aloqa-bandi">
+              <div class="aloqa-belgisi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="aloqa-nomi" data-tarjima="vaqtNomi">Ish vaqti</div>
+                <div class="aloqa-qiymati">Du – Sha: 08:30 – 20:30</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pastki-qism">
+  <div class="konteyner">
+    <div class="pastki-tor">
+      <div>
+       <img class="pastki-brend" src="https://ustudy.uz/assets/ustudy-logo-CErd1_xO.webp" alt="">
+        <p class="pastki-tavsif" data-tarjima="pastkiTavsif">
+          Ustudy — bilim, intizom va zamonaviy ko‘nikmalar markazi. Kelajagingizni mustahkam poydevor bilan quring.
+        </p>
+        <div class="ijtimoiy-tarmoqlar" aria-label="Ijtimoiy tarmoqlar">
+          <a href="#boglanish" class="ijtimoiy-tugma" aria-label="Telegram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </a>
+          <a href="#boglanish" class="ijtimoiy-tugma" aria-label="Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#boglanish" class="ijtimoiy-tugma" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="pastki-sarlavha" data-tarjima="pastkiMenyuSarlavha">Tezkor havolalar</h4>
+        <ul class="pastki-havolalar">
+          <li><a href="#bosh-sahifa" data-tarjima="menyuBosh">Home</a></li>
+          <li><a href="#kurslar" data-tarjima="menyuKurslar">Courses</a></li>
+          <li><a href="#oqituvchilar" data-tarjima="menyuOqituvchilar">Teachers</a></li>
+          <li><a href="#biz-haqimizda" data-tarjima="menyuHaqimizda">About Us</a></li>
+          <li><a href="#boglanish" data-tarjima="menyuBoglanish">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="pastki-sarlavha" data-tarjima="pastkiKurslarSarlavha">Mashhur kurslar</h4>
+        <ul class="pastki-havolalar">
+          <li><a href="#kurslar">English Language</a></li>
+          <li><a href="#kurslar">Mathematics</a></li>
+          <li><a href="#kurslar">Programming</a></li>
+          <li><a href="#kurslar">IELTS Preparation</a></li>
+          <li><a href="#kurslar">SAT Preparation</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="pastki-sarlavha" data-tarjima="pastkiAloqaSarlavha">Aloqa ma’lumotlari</h4>
+        <ul class="pastki-havolalar">
+          <li>Toshkent, Mirzo Ulug'bek ko'chasi, O‘zbekiston</li>
+          <li>+998 (66) 234-56-78</li>
+          <li>admissions@Ustudy.uz</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pastki-chiziq">
+      <span>© <span id="joriyYil">2026</span> Ustudy. <span data-tarjima="huquqlarMatni">Barcha huquqlar himoyalangan.</span></span>
+      <span data-tarjima="pastkiShior">Bilim bilan kelajak sari</span>
+    </div>
+  </div>
+</footer>
+
+<div class="savat-qoplama" id="savatQoplama"></div>
+<aside class="savat-oynasi" id="savatOynasi" aria-label="Kurslar savati">
+  <div class="savat-boshi">
+    <h3 class="savat-sarlavhasi" data-tarjima="savatSarlavha">Savat</h3>
+    <button type="button" class="yopish-tugmasi" id="savatYopishTugmasi" aria-label="Savatni yopish">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <div class="savat-tanasi" id="savatTanasi"></div>
+  <div class="savat-pastki">
+    <div class="savat-jami-qator">
+      <span class="savat-jami-yorliq" data-tarjima="savatJamiYorliq">Jami summa</span>
+      <span class="savat-jami-summa" id="savatJamiSumma">0 UZS</span>
+    </div>
+    <button type="button" class="tugma tugma-urguli" id="savatYakunlashTugma" style="width:100%;" data-tarjima="savatYakunlash">Ro‘yxatdan o‘tishni yakunlash</button>
+    <div class="muvaffaqiyat-xabari" id="savatTasdiqXabari" role="status">
+      Arizangiz qabul qilindi! Administratorimiz tanlangan kurslar bo‘yicha siz bilan bog‘lanadi.
+    </div>
+  </div>
+</aside>
+
+<div class="modal-qoplama" id="kabinetModalQoplama" role="dialog" aria-modal="true" aria-labelledby="kabinetModalSarlavha">
+  <div class="modal-oyna">
+    <div class="modal-boshi">
+      <h3 class="modal-sarlavha" id="kabinetModalSarlavha">Ustudy Kabinet</h3>
+      <button type="button" class="yopish-tugmasi" id="kabinetYopishTugma" aria-label="Modalni yopish">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-tanasi">
+      <div class="kabinet-varaqlari" role="tablist">
+        <button type="button" class="kabinet-varaq faol" id="kirishVaraqTugma" data-varaq="kirish" data-tarjima="kirishTugma">Login</button>
+        <button type="button" class="kabinet-varaq" id="royxatVaraqTugma" data-varaq="royxat" data-tarjima="royxatTugma">Register</button>
+      </div>
+
+      <form id="kirishFormasi" novalidate>
+        <div class="maydon-guruhi">
+          <label for="kirishLogin" class="maydon-yorligi">Email yoki telefon</label>
+          <input type="text" id="kirishLogin" class="maydon-kiritish" placeholder="student@ilmhub.uz">
+          <div class="xato-matni" id="kirishLoginXato"></div>
+        </div>
+        <div class="maydon-guruhi">
+          <label for="kirishParol" class="maydon-yorligi">Parol</label>
+          <input type="password" id="kirishParol" class="maydon-kiritish" placeholder="Kamida 6 ta belgi">
+          <div class="xato-matni" id="kirishParolXato"></div>
+        </div>
+        <button type="submit" class="tugma tugma-asosiy" style="width:100%;" data-tarjima="kirishTugma">Login</button>
+        <div class="muvaffaqiyat-xabari" id="kirishMuvaffaqiyat">Tizimga muvaffaqiyatli kirdingiz!</div>
+      </form>
+
+      <form id="royxatFormasi" style="display:none;" novalidate>
+        <div class="maydon-guruhi">
+          <label for="royxatIsm" class="maydon-yorligi">To‘liq ism-sharif</label>
+          <input type="text" id="royxatIsm" class="maydon-kiritish" placeholder="Boburjon Olimov">
+          <div class="xato-matni" id="royxatIsmXato"></div>
+        </div>
+        <div class="maydon-guruhi">
+          <label for="royxatTelefon" class="maydon-yorligi">Telefon raqam</label>
+          <input type="tel" id="royxatTelefon" class="maydon-kiritish" placeholder="+998 91 555 44 33">
+          <div class="xato-matni" id="royxatTelefonXato"></div>
+        </div>
+        <div class="maydon-guruhi">
+          <label for="royxatParol" class="maydon-yorligi">Parol yarating</label>
+          <input type="password" id="royxatParol" class="maydon-kiritish" placeholder="Kamida 6 ta belgi">
+          <div class="xato-matni" id="royxatParolXato"></div>
+        </div>
+        <button type="submit" class="tugma tugma-urguli" style="width:100%;" data-tarjima="royxatTugma">Register</button>
+        <div class="muvaffaqiyat-xabari" id="royxatMuvaffaqiyat">Ro‘yxatdan o‘tish muvaffaqiyatli yakunlandi!</div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="modal-qoplama" id="kursBatafsilQoplama" role="dialog" aria-modal="true" aria-labelledby="batafsilSarlavha">
+  <div class="modal-oyna">
+    <div class="modal-boshi">
+      <h3 class="modal-sarlavha" id="batafsilSarlavha">Kurs tafsilotlari</h3>
+      <button type="button" class="yopish-tugmasi" id="batafsilYopishTugma" aria-label="Tafsilotlarni yopish">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-tanasi" id="batafsilMazmuni"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
